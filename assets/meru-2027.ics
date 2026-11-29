@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Meru Annual Combinatorics Conference//Meru 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:meru-2027@meruconference.github.io
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:Fifth Meru Annual Combinatorics Conference
+LOCATION:Department of Mathematics\, Cochin University of Science and
+  Technology\, Kochi\, Kerala\, India
+DESCRIPTION:Conference dates. Registration and programme details are
+  forthcoming.
+URL:https://meruconference.github.io/meru/
+END:VEVENT
+END:VCALENDAR

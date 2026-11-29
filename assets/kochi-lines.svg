@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" fill="none">
+  <!-- Original abstract illustration, not a photograph or a map. -->
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31594e"/><stop offset="1" stop-color="#0a2b26"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dfc480" stop-opacity=".45"/><stop offset="1" stop-color="#dfc480" stop-opacity=".05"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h620v430H0z"/>
+  <circle cx="453" cy="116" r="63" fill="#dfc480" opacity=".85"/>
+  <g stroke="#e3d1a1" stroke-width="1.1" opacity=".64"><path d="M-10 260 113 193l74 39 119-96 145 106 68-38 111 55"/><path d="M-10 275 113 214l74 34 119-88 145 96 68-35 111 54"/><path d="M-10 288 113 235l74 29 119-80 145 89 68-32 111 48"/><path d="M-10 301 113 256l74 23 119-71 145 80 68-30 111 44"/></g>
+  <path d="M0 306c80-18 130 28 213 8 87-20 139-18 207 3 72 22 142-27 200-14v127H0Z" fill="#0a2b26" opacity=".72"/>
+  <g stroke="url(#water)" stroke-width="1.5"><path d="M0 325c100-28 143 24 218 5s139-17 200 2 136-21 202-10"/><path d="M0 343c100-28 143 24 218 5s139-17 200 2 136-21 202-10"/><path d="M0 361c100-28 143 24 218 5s139-17 200 2 136-21 202-10"/><path d="M0 379c100-28 143 24 218 5s139-17 200 2 136-21 202-10"/></g>
+  <g stroke="#e6d3a3" stroke-width="1.1" opacity=".8"><path d="M82 292 103 130 272 292M103 130l99 24L82 292M103 130l-59 66M202 154l70 138M202 154l-13 138M82 292h190"/><path d="M103 130v162m99-138v138m-48-117v117m-50-78h125m-139 40h166" opacity=".55"/></g>
+  <g stroke="#e4c785" stroke-width="1" opacity=".48"><path d="M26 26h25m-25 0v25m568-25h-25m25 0v25M594 404h-25m25 0v-25"/></g>
+</svg>
